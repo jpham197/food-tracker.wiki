@@ -22,4 +22,7 @@ via SSH
 
 `ng serve`
 
+You should see:
+>√ Compiled successfully.
+
 Access on `http://localhost:4200`
