@@ -17,3 +17,9 @@ via SSH
 `cd food-tracker`
 
 `npm install`
+
+## Run this thing
+
+`ng serve`
+
+Access on `http://localhost:4200`
